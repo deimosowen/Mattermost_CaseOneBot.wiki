@@ -10,7 +10,6 @@ Tags allow for the automatic insertion of specific information into messages pro
 - **{user_id}**: ID of the user who sent the message.
 - **{channel_id}**: ID of the channel in which the message was sent.
 - **{message}**: Message text.
-- **{type}**: Message type (if present).
 - **{hashtags}**: Hashtags present in the message.
 - **{sender_name}**: Sender's name of the message.
 - **{channel_display_name}**: Displayed name of the channel.
