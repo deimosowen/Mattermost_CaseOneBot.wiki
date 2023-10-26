@@ -14,4 +14,3 @@ Tags allow for the automatic insertion of specific information into messages pro
 - **{sender_name}**: Sender's name of the message.
 - **{channel_display_name}**: Displayed name of the channel.
 - **{channel_name}**: Technical name of the channel.
-- **{channel_type}**: Channel type (`P` for private channels, `O` for open channels, etc.).
