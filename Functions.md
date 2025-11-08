@@ -1,5 +1,3 @@
-## Wiki Page: Functionality
-
 ### Functionality
 
 CaseOneBot can perform the following functions using the ChatGPT API:
